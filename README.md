@@ -4,7 +4,7 @@ A browser-based chess clock with custom time controls, move counts, and a chessb
 
 ## Play
 
-Open the published site at https://vianfredo-en.github.io/chess-clock/. No GitHub account is needed to use it.
+After GitHub Pages is enabled, the site will be available at https://vianfredo-en.github.io/chess-clock/. No GitHub account is needed to use it.
 
 ## Controls
 
